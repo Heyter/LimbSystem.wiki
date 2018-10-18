@@ -51,3 +51,9 @@
 
 -- # A function to get limb a player data.
 `function playerMeta:LimbData()`
+
+
+## Example
+`Limb:AddHealth(player, HITGROUP_HEAD, 10) -- Add`
+
+`Limb:AddHealth(player, HITGROUP_HEAD, -10) -- Take`
