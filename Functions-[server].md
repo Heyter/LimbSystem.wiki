@@ -37,7 +37,7 @@
 `function Limb:GetScaleDamage(hitgroup)`
 
 -- # A function to add/take a player's health limb.
-`function Limb:AddHealth(player, hitGroup, damage)`
+`function Limb:SetHealth(player, hitGroup, damage)`
 
 -- # A function to heal a player's body.
 `function Limb:HealBody(player, amount)`
@@ -56,6 +56,6 @@
 
 
 ## Example
-`Limb:AddHealth(player, HITGROUP_HEAD, 10) -- Add`
+`Limb:SetHealth(player, HITGROUP_HEAD, 10) -- Decrease health limb`
 
-`Limb:AddHealth(player, HITGROUP_HEAD, -10) -- Take`
+`Limb:SetHealth(player, HITGROUP_HEAD, -10) -- Increase health limb`
